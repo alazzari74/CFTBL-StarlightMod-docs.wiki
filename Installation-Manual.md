@@ -13,11 +13,27 @@ There are only two parts:
 ## 2. Installation
 ### Step 1
 - Lift your play field
-![1-under playfield](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/3f96eee5-18d0-428d-833d-abca1af227a9)
+![1-under playfield](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/3f96eee5-18d0-428d-833d-abca1af227a9 =20%x)
 - Locate the Flasher at Bottom right
 ![1 1-under playfield-flasher](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/8fed85a0-47fa-4cab-b964-d3afed8164c1)
+
 ### Step 2
 - Remove the flasher screw and leave the hole empty
 ![2 0 remove flasher](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/024708a9-ed06-458a-ac60-38d6900aab55)
 ![2 1 remove flasher](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/4aad8c69-bfeb-46cc-be22-91a970eda17b)
+
+### Step 3
+- Lift down the playfield 
+- Remove the bolt on Plastic on the top right corner
+![Remove bolt](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/436ddd4a-10cb-4d86-9e44-19babbf216e9)
+
+### Step 4
+- put the Starlight mod cable into the flasher hole. The cable must outside of the steel lane as shown in the picture
+> To allow you to insert the cable , smooth pull up the plastic but be carefull to don't broke it!)
+
+![IMG_2078](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/3696dcab-6709-435d-9ce7-46ed4ed74652)
+- After cable installation, restore the plastic position and then place the Starlinght Mod onto the plastic and the hole on the screw
+
+![IMG_2097](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/dba440ee-ea7e-412b-9598-7dea920ff0ee)
+![IMG_2095](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/2a7ca26e-ec99-4afc-8cd7-9a2551e41b9c)
 
