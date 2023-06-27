@@ -37,7 +37,7 @@ There are only two parts:
 - After the cable installation, restore the plastic position and then place the Starlinght Mod onto the plastic with the hole on the screw
 
 ![IMG_2097](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/dba440ee-ea7e-412b-9598-7dea920ff0ee)
-- Restore the bolt position and fix the Starlight mod
+- Screw in the bolt to secure the Starlight mod and plastic
 ![IMG_2095](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/2a7ca26e-ec99-4afc-8cd7-9a2551e41b9c)
 
 ### Step 5 - Install the CPU
