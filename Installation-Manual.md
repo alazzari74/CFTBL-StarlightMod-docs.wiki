@@ -50,7 +50,7 @@ There are only two parts:
 
 ![IMG_2101](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/f49349ed-c9d7-495b-a19f-160c6b0e37c5)![IMG_2093](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/c16c3f05-a3d8-46f9-93b1-87bd4eb8a346)
 
-- Then connect the pinball J1 cable, previously connected to A 15541 board, and the Starlight cable to the CPU in the each socket.
+- Connect the **pinball J1 cable**, previously connected to A15541 board, and the **Starlight cable** to the CPU in each socket.
 > _Follow the right orientation of the socket, don't force if it doesn't match._
 
 ![IMG_2085](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/6601a81f-c540-4144-92a2-37b35ebcf374)
@@ -62,6 +62,6 @@ Secure the cable through the path on the existing wires
 
 
 ## step 7 - Finish
-- Restore the Flasher ad remeber to screw again to the playfield
+- Restore the Flasher ad **remember to screw it to the playfield**
 - Pull down the playfield 
 - Turn on the Pinball Machine to check that all works fine!
