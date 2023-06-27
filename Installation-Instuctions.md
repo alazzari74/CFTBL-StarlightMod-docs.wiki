@@ -55,13 +55,13 @@ There are only two parts:
 
 ![IMG_2085](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/6601a81f-c540-4144-92a2-37b35ebcf374)
 
-### step 6 - Secure the cable
+### Step 6 - Secure the cable
 Secure the cable through the path on the existing wires
 
 ![IMG_2082](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/734b3fdf-7c5c-48b4-a7e2-ec79cc849e50)
 
 
-### step 7 - Finish
+### Step 7 - Finish
 - Restore the Flasher ad **remember to screw it to the playfield**
 - Pull down the playfield 
 - Turn on the Pinball Machine to check that all works fine!
