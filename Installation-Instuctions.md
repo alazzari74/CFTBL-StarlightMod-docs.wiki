@@ -30,8 +30,8 @@ There are only two parts:
 ![Remove bolt](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/436ddd4a-10cb-4d86-9e44-19babbf216e9)
 
 ### Step 4 - Install the Starlight Mod
-- put the Starlight mod cable into the flasher hole. The cable must be outside of the steel lane as showned in the picture
-> To help you to insert the cable easly, lift slightly the plastic but **be carefull to don't broke it**!
+- put the Starlight mod cable into the flasher hole. The cable must be outside of the steel lane as shown in the picture
+> To help you to insert the cable easly, lift slightly the plastic but **be carefull to not break it**!
 
 ![IMG_2078](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/3696dcab-6709-435d-9ce7-46ed4ed74652)
 - After the cable installation, restore the plastic position and then place the Starlinght Mod onto the plastic with the hole on the screw
@@ -41,7 +41,7 @@ There are only two parts:
 ![IMG_2095](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/2a7ca26e-ec99-4afc-8cd7-9a2551e41b9c)
 
 ### Step 5 - Install the CPU
-- Lift up again the playfield
+- Lift up the playfield
 - Locate the board **A15541**
 ![IMG_2098-Board](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/f85d5369-ed73-46d6-b1dd-ad791ecc7ecb)
 - Disconnect the cable from the J1 connector on the top right of the A15541 board
@@ -61,7 +61,7 @@ Secure the cable through the path on the existing wires
 ![IMG_2082](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/734b3fdf-7c5c-48b4-a7e2-ec79cc849e50)
 
 
-## step 7 - Finish
+### step 7 - Finish
 - Restore the Flasher ad **remember to screw it to the playfield**
 - Pull down the playfield 
 - Turn on the Pinball Machine to check that all works fine!
