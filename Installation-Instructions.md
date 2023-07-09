@@ -54,9 +54,9 @@ There are only two parts:
 
 - Connect the **pinball J1 cable**, previously connected to A15541 board, and the **Starlight cable** to the CPU in each socket.
 
-`Follow the right orientation of the socket, don't force if it doesn't match.`
-
-`WARNING! Check to match correctly the PINS otherwise you can damage the PINBALL or the CPU. If it's happens, check the fuse on the Starlight CPU and change it if burned.`
+### WARNING!
+**`Follow the right orientation of the socket, don't force if it doesn't match.`**
+**`Check to match correctly the PINS otherwise you can damage the PINBALL or the CPU. If it's happens, check the fuse on the Starlight CPU and change it if burned.`**
 
 ![IMG_2085](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/6601a81f-c540-4144-92a2-37b35ebcf374)
 
