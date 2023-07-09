@@ -45,6 +45,12 @@ There are only two parts:
 - Locate the board **A15541**
 ![IMG_2098-Board](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/f85d5369-ed73-46d6-b1dd-ad791ecc7ecb)
 - Disconnect the cable from the J1 connector on the top right of the A15541 board
+
+|||
+|---|---|
+|![IMG_2175-pin-match](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/01ccf36c-4562-4569-bfe4-c25099d18d40)|![IMG_2175-pin-match2](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/0b96d182-2be6-4885-9b42-c4b7528f13ac)|
+
+
 ![IMG_2103](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/8ef59cdf-aa1f-4ba0-a744-8876369dd692)
 - Connect the CPU to J1 connector on the A15541 board following the right orientation
 
