@@ -54,7 +54,7 @@ There are only two parts:
 
 - Connect the **pinball J1 cable**, previously connected to A15541 board, and the **Starlight cable** to the CPU in each socket.
 
-### Step 5 - WARNING!
+#### WARNING!
 **`Follow the right orientation of the socket, don't force if it doesn't match.`**  
 
 **`Check to match correctly the PINS otherwise you can damage the PINBALL or the CPU. If it's happens, check the fuse on the Starlight CPU and change it if burned.`**
