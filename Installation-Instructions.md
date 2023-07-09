@@ -43,27 +43,25 @@ There are only two parts:
 ### Step 5 - Install the CPU
 - Lift up the playfield
 - Locate the board **A15541**
+
 ![IMG_2098-Board](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/f85d5369-ed73-46d6-b1dd-ad791ecc7ecb)
+
 - Disconnect the cable from the J1 connector on the top right of the A15541 board
+![IMG_2103](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/8ef59cdf-aa1f-4ba0-a744-8876369dd692)
+
+- Connect the CPU to J1 connector on the A15541 board following the right orientation
 
 |||
 |---|---|
+|![IMG_2101](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/f49349ed-c9d7-495b-a19f-160c6b0e37c5)|![IMG_2093](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/c16c3f05-a3d8-46f9-93b1-87bd4eb8a346)|
 |![IMG_2175-pin-match](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/01ccf36c-4562-4569-bfe4-c25099d18d40)|![IMG_2175-pin-match2](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/0b96d182-2be6-4885-9b42-c4b7528f13ac)|
-
-
-![IMG_2103](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/8ef59cdf-aa1f-4ba0-a744-8876369dd692)
-- Connect the CPU to J1 connector on the A15541 board following the right orientation
-
-
- 
-![IMG_2101](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/f49349ed-c9d7-495b-a19f-160c6b0e37c5)![IMG_2093](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/c16c3f05-a3d8-46f9-93b1-87bd4eb8a346)
-
-- Connect the **pinball J1 cable**, previously connected to A15541 board, and the **Starlight cable** to the CPU in each socket.
 
 #### WARNING!
 **`Follow the right orientation of the socket, don't force if it doesn't match.`**  
 
 **`Check to match correctly the PINS otherwise you can damage the PINBALL or the CPU. If it's happens, check the fuse on the Starlight CPU and change it if burned.`**
+
+- Connect the **pinball J1 cable**, previously connected to A15541 board, and the **Starlight cable** to the CPU in each socket.
 
 ![IMG_2085](https://github.com/alazzari74/CFTBL-StarlightMod-docs/assets/42973429/6601a81f-c540-4144-92a2-37b35ebcf374)
 
